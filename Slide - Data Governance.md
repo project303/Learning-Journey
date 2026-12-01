@@ -1,7 +1,10 @@
 # Slide 1: Cover
 **Judul:** Pengantar Data Governance: Mengubah "Data Chaos" Menjadi Aset Terpercaya
+
 **Subjudul:** Crash Course Data Governance & Implementasi OpenMetadata
+
 **Target Peserta:** Pemula (Data Analyst, Data Engineer, IT, & Business User)
+
 **Durasi Sesi:** 60–90 Menit
 
 ---
