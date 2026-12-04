@@ -28,11 +28,7 @@ Setiap kali saya mencoba men-deploy Moodle, rasanya sangat menyakitkan. Karena s
 
 Orang-orang hebat di Elestio memberi kita image yang akan kita gunakan. Anda dapat menemukannya di:
 
-## elestio/moodle - Docker Image
-
-### ⁠ adalah platform pembelajaran sumber terbuka (open source) terpopuler di dunia. Ini adalah Manajemen Pembelajaran yang fleksibel, dapat disesuaikan, dan kaya fitur…
-
-hub.docker.com
+[hub.docker.com](https://hub.docker.com/r/elestio/moodle)
 
 Singkatnya, konfigurasinya seperti ini:
 
