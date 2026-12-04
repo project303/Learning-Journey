@@ -94,7 +94,7 @@ Saya membuat beberapa perubahan.
 
 Jika Anda mencoba menjalankan compose secara lokal, Anda akan mendapatkan kesalahan berikut:
 
-![image](./images/2612041)
+![image](./images/2612043-moodle-error-page.webp)
 Halaman kesalahan Moodle
 
 Kontainer ini dirancang untuk digunakan di lingkungan produksi. Dengan HTTPS, SSL, dan sebagainya. Saya tidak tahu bagaimana dengan Anda, tetapi saya ingin melihat sesuatu berjalan secara lokal terlebih dahulu sebelum mengatur domain untuknya.
