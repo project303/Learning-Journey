@@ -1,24 +1,26 @@
-**Judul:** Deploy Moodle dengan Docker
+**Title:** Deploy Moodle with Docker
 
-**Penulis:** Jose Garcia
+**Author:** Jose Garcia
 
-**Tanggal:** 7/1/2026
+**Date:** 7/1/2026
 
-**Sumber:** [https://medium.com/@jogarcia/deploy-moodle-with-docker-9756bc83ed3f](https://medium.com/@jogarcia/deploy-moodle-with-docker-9756bc83ed3f)
+**Source:** [https://medium.com/@jogarcia/deploy-moodle-with-docker-9756bc83ed3f](https://medium.com/@jogarcia/deploy-moodle-with-docker-9756bc83ed3f)
 
 ---
 
-# Peta Struktur Halaman
+## Page Structure Map
 ```text
-Deploy Moodle dengan Docker
+Deploy Moodle with Docker
 ├── elestio/moodle - Docker Image
-│   └── ⁠ adalah platform pembelajaran sumber terbuka (open source) terpopuler di dunia. Ini adalah Manajemen Pembelajaran yang fleksibel, dapat disesuaikan, dan kaya fitur…
-├── Nonaktifkan SSL untuk tujuan pengujian
-├── Dapatkan cerita Jose Garcia di kotak masuk Anda
-└── Kesimpulan
+│   └── ⁠ is the world's open source learning platform. It is a flexible, customizable, and feature-rich Learning Management…
+├── Disable SSL for testing purposes
+├── Get Jose Garcia’s stories in your inbox
+└── Conclusions
 ```
 
 ---
+
+# Deploy Moodle dengan Docker
 
 Gambar oleh Grok
 
@@ -92,13 +94,11 @@ Saya membuat beberapa perubahan.
 
 Jika Anda mencoba menjalankan compose secara lokal, Anda akan mendapatkan kesalahan berikut:
 
+![image](./images/2612041)
 Halaman kesalahan Moodle
 
 Kontainer ini dirancang untuk digunakan di lingkungan produksi. Dengan HTTPS, SSL, dan sebagainya. Saya tidak tahu bagaimana dengan Anda, tetapi saya ingin melihat sesuatu berjalan secara lokal terlebih dahulu sebelum mengatur domain untuknya.
 
-## Dapatkan cerita Jose Garcia di kotak masuk Anda
-
-Bergabunglah dengan Medium secara gratis untuk mendapatkan pembaruan dari penulis ini.
 
 Untuk menonaktifkan SSL, Anda dapat menjalankan perintah:
 
